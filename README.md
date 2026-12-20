@@ -1,16 +1,17 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**haichingo205/haichingo205** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3>WELCOME TO MY PAGE 👋 👋 👋</h3>
 
-Here are some ideas to get you started:
+<p>
+  My name is Hai. I am a final-year IT student at Can Tho University.
+  I am interested in the following topics: Web Development, Backend Engineering, Data Analyst.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h2>📫 How to reach me:</h2>
+
+<p>
+ <a href="mailto:ngochihai2211@gmail.com">Email</a>·
+  <a href="https://github.com/haichingo205?tab=repositories">GitHub</a>
+</p>
+
+</div>
